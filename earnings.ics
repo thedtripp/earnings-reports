@@ -156,21 +156,21 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-fy2026-q4-20270112@earnings-calendar
-DTSTAMP:20261130T000000Z
-SEQUENCE:0
+DTSTAMP:20261201T000000Z
+SEQUENCE:1
 SUMMARY:DISPUTED: JPM earnings\, Q4 FY26\, time not reported
 DTSTART:20270112T133000Z
 DTEND:20270112T143000Z
 DESCRIPTION:DISPUTED: the sources disagree on the date of this release.\nTh
- is date (Tue Jan 12\, 2027) comes from Nasdaq and Alpha Vantage.\nFinnhub 
- reports Thu Jan 14\, 2027 instead (listed as a separate DISPUTED event).\n
- Earnings release. The conference call is normally the same day\, shortly a
- fter the release\; the exact call time is in the company's own announcemen
- t.\nRelease timing: Nasdaq: time not reported\; Alpha Vantage: time not re
- ported.\nStart time approximate: no source says whether the release is bef
- ore open or after close\, so 8:30 AM EST is a placeholder.\nStatus: estima
- ted (Nasdaq). Alpha Vantage does not say whether the date is confirmed.\nI
- nvestor relations: https://www.jpmorganchase.com/ir
+ is date (Tue Jan 12\, 2027) comes from Alpha Vantage.\nFinnhub and Nasdaq 
+ report Thu Jan 14\, 2027 instead (listed as a separate DISPUTED event).\nE
+ arnings release. The conference call is normally the same day\, shortly af
+ ter the release\; the exact call time is in the company's own announcement
+ .\nRelease timing: Alpha Vantage: time not reported.\nStart time approxima
+ te: no source says whether the release is before open or after close\, so 
+ 8:30 AM EST is a placeholder.\nStatus: not reported (Alpha Vantage does no
+ t say whether the date is confirmed or estimated).\nInvestor relations: ht
+ tps://www.jpmorganchase.com/ir
 URL:https://www.jpmorganchase.com/ir
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -194,21 +194,40 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-fy2026-q4-20270114@earnings-calendar
-DTSTAMP:20261130T000000Z
-SEQUENCE:0
-SUMMARY:DISPUTED: JPM earnings\, Q4 FY26\, after close
-DTSTART:20270114T213000Z
-DTEND:20270114T223000Z
+DTSTAMP:20261201T000000Z
+SEQUENCE:1
+SUMMARY:DISPUTED: JPM earnings\, Q4 FY26\, timing unclear
+DTSTART:20270114T133000Z
+DTEND:20270114T143000Z
 DESCRIPTION:DISPUTED: the sources disagree on the date of this release.\nTh
- is date (Thu Jan 14\, 2027) comes from Finnhub.\nNasdaq and Alpha Vantage 
- report Tue Jan 12\, 2027 instead (listed as a separate DISPUTED event).\nE
- arnings release. The conference call is normally the same day\, shortly af
- ter the release\; the exact call time is in the company's own announcement
- .\nRelease timing: Finnhub: after close.\nStart time approximate: the sour
- ce gives only "after close"\, with no clock time\, so 4:30 PM EST is a def
- ault.\nStatus: not reported (Finnhub does not say whether the date is conf
- irmed or estimated).\nInvestor relations: https://www.jpmorganchase.com/ir
+ is date (Thu Jan 14\, 2027) comes from Finnhub and Nasdaq.\nAlpha Vantage 
+ reports Tue Jan 12\, 2027 instead (listed as a separate DISPUTED event).\n
+ Earnings release. The conference call is normally the same day\, shortly a
+ fter the release\; the exact call time is in the company's own announcemen
+ t.\nRelease timing: Finnhub: after close\; Nasdaq: before open.\nStart tim
+ e approximate: the sources give different release timings\, so the event s
+ tarts at the earlier default\, 8:30 AM EST.\nStatus: confirmed (Nasdaq). F
+ innhub does not say whether the date is confirmed.\nInvestor relations: ht
+ tps://www.jpmorganchase.com/ir
 URL:https://www.jpmorganchase.com/ir
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bac-fy2026-q4@earnings-calendar
+DTSTAMP:20261201T000000Z
+SEQUENCE:0
+SUMMARY:BAC earnings\, Q4 FY26\, before open
+DTSTART:20270115T133000Z
+DTEND:20270115T143000Z
+DESCRIPTION:Earnings release. The conference call is normally the same day\
+ , shortly after the release\; the exact call time is in the company's own 
+ announcement.\nRelease timing: Finnhub: before open\; Nasdaq: before open\
+ ; Alpha Vantage: before open.\nStart time approximate: the sources give on
+ ly "before open"\, with no clock time\, so 8:30 AM EST is a default.\nDate
+  source: Finnhub\, Nasdaq and Alpha Vantage agree.\nStatus: confirmed (Nas
+ daq). Finnhub and Alpha Vantage do not say whether the date is confirmed.\
+ nInvestor relations: https://investor.bankofamerica.com
+URL:https://investor.bankofamerica.com
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
