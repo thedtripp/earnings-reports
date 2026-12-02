@@ -8,38 +8,20 @@ X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:crwd-fy2027-q3@earnings-calendar
-DTSTAMP:20261125T000000Z
-SEQUENCE:1
-SUMMARY:CRWD earnings\, Q3 FY27\, time not reported
-DTSTART:20261201T133000Z
-DTEND:20261201T143000Z
-DESCRIPTION:Earnings release. The conference call is normally the same day\
- , shortly after the release\; the exact call time is in the company's own 
- announcement.\nRelease timing: Finnhub: time not reported.\nStart time app
- roximate: no source says whether the release is before open or after close
- \, so 8:30 AM EST is a placeholder.\nDate source: Finnhub only (Nasdaq and
-  Alpha Vantage have no date for this quarter).\nStatus: not reported (Finn
- hub does not say whether the date is confirmed or estimated).\nInvestor re
- lations: https://ir.crowdstrike.com
-URL:https://ir.crowdstrike.com
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:crm-fy2027-q3@earnings-calendar
-DTSTAMP:20261114T000000Z
-SEQUENCE:3
+DTSTAMP:20261202T000000Z
+SEQUENCE:4
 SUMMARY:CRM earnings\, Q3 FY27\, after close
 DTSTART:20261202T213000Z
 DTEND:20261202T223000Z
 DESCRIPTION:Earnings release. The conference call is normally the same day\
  , shortly after the release\; the exact call time is in the company's own 
- announcement.\nRelease timing: Finnhub: after close\; Nasdaq: after close\
- ; Alpha Vantage: after close.\nStart time approximate: the sources give on
- ly "after close"\, with no clock time\, so 4:30 PM EST is a default.\nDate
-  source: Finnhub\, Nasdaq and Alpha Vantage agree.\nStatus: confirmed (Nas
- daq). Finnhub and Alpha Vantage do not say whether the date is confirmed.\
- nInvestor relations: https://investor.salesforce.com
+ announcement.\nRelease timing: Finnhub: after close\; Alpha Vantage: after
+  close.\nStart time approximate: the sources give only "after close"\, wit
+ h no clock time\, so 4:30 PM EST is a default.\nDate source: Finnhub and A
+ lpha Vantage only (Nasdaq has no date for this quarter).\nStatus: not repo
+ rted (Finnhub and Alpha Vantage do not say whether the date is confirmed o
+ r estimated).\nInvestor relations: https://investor.salesforce.com
 URL:https://investor.salesforce.com
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -155,26 +137,6 @@ URL:https://investors.nike.com
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:jpm-fy2026-q4-20270112@earnings-calendar
-DTSTAMP:20261201T000000Z
-SEQUENCE:1
-SUMMARY:DISPUTED: JPM earnings\, Q4 FY26\, time not reported
-DTSTART:20270112T133000Z
-DTEND:20270112T143000Z
-DESCRIPTION:DISPUTED: the sources disagree on the date of this release.\nTh
- is date (Tue Jan 12\, 2027) comes from Alpha Vantage.\nFinnhub and Nasdaq 
- report Thu Jan 14\, 2027 instead (listed as a separate DISPUTED event).\nE
- arnings release. The conference call is normally the same day\, shortly af
- ter the release\; the exact call time is in the company's own announcement
- .\nRelease timing: Alpha Vantage: time not reported.\nStart time approxima
- te: no source says whether the release is before open or after close\, so 
- 8:30 AM EST is a placeholder.\nStatus: not reported (Alpha Vantage does no
- t say whether the date is confirmed or estimated).\nInvestor relations: ht
- tps://www.jpmorganchase.com/ir
-URL:https://www.jpmorganchase.com/ir
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:unh-fy2026-q4@earnings-calendar
 DTSTAMP:20261130T000000Z
 SEQUENCE:0
@@ -193,22 +155,20 @@ URL:https://www.unitedhealthgroup.com/investors.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:jpm-fy2026-q4-20270114@earnings-calendar
-DTSTAMP:20261201T000000Z
-SEQUENCE:1
-SUMMARY:DISPUTED: JPM earnings\, Q4 FY26\, timing unclear
+UID:jpm-fy2026-q4@earnings-calendar
+DTSTAMP:20261202T000000Z
+SEQUENCE:0
+SUMMARY:JPM earnings\, Q4 FY26\, timing unclear
 DTSTART:20270114T133000Z
 DTEND:20270114T143000Z
-DESCRIPTION:DISPUTED: the sources disagree on the date of this release.\nTh
- is date (Thu Jan 14\, 2027) comes from Finnhub and Nasdaq.\nAlpha Vantage 
- reports Tue Jan 12\, 2027 instead (listed as a separate DISPUTED event).\n
- Earnings release. The conference call is normally the same day\, shortly a
- fter the release\; the exact call time is in the company's own announcemen
- t.\nRelease timing: Finnhub: after close\; Nasdaq: before open.\nStart tim
- e approximate: the sources give different release timings\, so the event s
- tarts at the earlier default\, 8:30 AM EST.\nStatus: confirmed (Nasdaq). F
- innhub does not say whether the date is confirmed.\nInvestor relations: ht
- tps://www.jpmorganchase.com/ir
+DESCRIPTION:Earnings release. The conference call is normally the same day\
+ , shortly after the release\; the exact call time is in the company's own 
+ announcement.\nRelease timing: Finnhub: after close\; Nasdaq: before open\
+ ; Alpha Vantage: before open.\nStart time approximate: the sources give di
+ fferent release timings\, so the event starts at the earlier default\, 8:3
+ 0 AM EST.\nDate source: Finnhub\, Nasdaq and Alpha Vantage agree.\nStatus:
+  confirmed (Nasdaq). Finnhub and Alpha Vantage do not say whether the date
+  is confirmed.\nInvestor relations: https://www.jpmorganchase.com/ir
 URL:https://www.jpmorganchase.com/ir
 TRANSP:TRANSPARENT
 END:VEVENT
