@@ -8,24 +8,6 @@ X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:crm-fy2027-q3@earnings-calendar
-DTSTAMP:20261202T000000Z
-SEQUENCE:4
-SUMMARY:CRM earnings\, Q3 FY27\, after close
-DTSTART:20261202T213000Z
-DTEND:20261202T223000Z
-DESCRIPTION:Earnings release. The conference call is normally the same day\
- , shortly after the release\; the exact call time is in the company's own 
- announcement.\nRelease timing: Finnhub: after close\; Alpha Vantage: after
-  close.\nStart time approximate: the sources give only "after close"\, wit
- h no clock time\, so 4:30 PM EST is a default.\nDate source: Finnhub and A
- lpha Vantage only (Nasdaq has no date for this quarter).\nStatus: not repo
- rted (Finnhub and Alpha Vantage do not say whether the date is confirmed o
- r estimated).\nInvestor relations: https://investor.salesforce.com
-URL:https://investor.salesforce.com
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:avgo-fy2026-q4@earnings-calendar
 DTSTAMP:20261112T000000Z
 SEQUENCE:1
@@ -134,24 +116,6 @@ DESCRIPTION:DISPUTED: the sources disagree on the date of this release.\nTh
  age does not say whether the date is confirmed.\nInvestor relations: https
  ://investors.nike.com
 URL:https://investors.nike.com
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:unh-fy2026-q4@earnings-calendar
-DTSTAMP:20261130T000000Z
-SEQUENCE:0
-SUMMARY:UNH earnings\, Q4 FY26\, time not reported
-DTSTART:20270112T133000Z
-DTEND:20270112T143000Z
-DESCRIPTION:Earnings release. The conference call is normally the same day\
- , shortly after the release\; the exact call time is in the company's own 
- announcement.\nRelease timing: Alpha Vantage: time not reported.\nStart ti
- me approximate: no source says whether the release is before open or after
-  close\, so 8:30 AM EST is a placeholder.\nDate source: Alpha Vantage only
-  (Finnhub and Nasdaq have no date for this quarter).\nStatus: not reported
-  (Alpha Vantage does not say whether the date is confirmed or estimated).\
- nInvestor relations: https://www.unitedhealthgroup.com/investors.html
-URL:https://www.unitedhealthgroup.com/investors.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
