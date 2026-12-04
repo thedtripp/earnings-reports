@@ -27,19 +27,19 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cost-fy2027-q1@earnings-calendar
-DTSTAMP:20261117T000000Z
-SEQUENCE:1
+DTSTAMP:20261204T000000Z
+SEQUENCE:2
 SUMMARY:COST earnings\, Q1 FY27\, after close
 DTSTART:20261210T213000Z
 DTEND:20261210T223000Z
 DESCRIPTION:Earnings release. The conference call is normally the same day\
  , shortly after the release\; the exact call time is in the company's own 
- announcement.\nRelease timing: Finnhub: time not reported\; Nasdaq: after 
- close\; Alpha Vantage: after close.\nStart time approximate: the sources g
- ive only "after close"\, with no clock time\, so 4:30 PM EST is a default.
- \nDate source: Finnhub\, Nasdaq and Alpha Vantage agree.\nStatus: confirme
- d (Nasdaq). Finnhub and Alpha Vantage do not say whether the date is confi
- rmed.\nInvestor relations: https://investor.costco.com
+ announcement.\nRelease timing: Finnhub: after close\; Nasdaq: after close\
+ ; Alpha Vantage: after close.\nStart time approximate: the sources give on
+ ly "after close"\, with no clock time\, so 4:30 PM EST is a default.\nDate
+  source: Finnhub\, Nasdaq and Alpha Vantage agree.\nStatus: confirmed (Nas
+ daq). Finnhub and Alpha Vantage do not say whether the date is confirmed.\
+ nInvestor relations: https://investor.costco.com
 URL:https://investor.costco.com
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -152,6 +152,24 @@ DESCRIPTION:Earnings release. The conference call is normally the same day\
  daq). Finnhub and Alpha Vantage do not say whether the date is confirmed.\
  nInvestor relations: https://investor.bankofamerica.com
 URL:https://investor.bankofamerica.com
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nflx-fy2026-q4@earnings-calendar
+DTSTAMP:20261204T000000Z
+SEQUENCE:0
+SUMMARY:NFLX earnings\, Q4 FY26\, after close
+DTSTART:20270118T213000Z
+DTEND:20270118T223000Z
+DESCRIPTION:Earnings release. The conference call is normally the same day\
+ , shortly after the release\; the exact call time is in the company's own 
+ announcement.\nRelease timing: Finnhub: after close.\nStart time approxima
+ te: the source gives only "after close"\, with no clock time\, so 4:30 PM 
+ EST is a default.\nDate source: Finnhub only (Nasdaq and Alpha Vantage hav
+ e no date for this quarter).\nStatus: not reported (Finnhub does not say w
+ hether the date is confirmed or estimated).\nInvestor relations: https://i
+ r.netflix.net
+URL:https://ir.netflix.net
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
