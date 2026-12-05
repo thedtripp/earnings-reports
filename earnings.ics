@@ -155,21 +155,59 @@ URL:https://investor.bankofamerica.com
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:nflx-fy2026-q4@earnings-calendar
-DTSTAMP:20261204T000000Z
+UID:nflx-fy2026-q4-20270118@earnings-calendar
+DTSTAMP:20261205T000000Z
 SEQUENCE:0
-SUMMARY:NFLX earnings\, Q4 FY26\, after close
+SUMMARY:DISPUTED: NFLX earnings\, Q4 FY26\, after close
 DTSTART:20270118T213000Z
 DTEND:20270118T223000Z
+DESCRIPTION:DISPUTED: the sources disagree on the date of this release.\nTh
+ is date (Mon Jan 18\, 2027) comes from Finnhub.\nNasdaq and Alpha Vantage 
+ report Tue Jan 19\, 2027 instead (listed as a separate DISPUTED event).\nE
+ arnings release. The conference call is normally the same day\, shortly af
+ ter the release\; the exact call time is in the company's own announcement
+ .\nRelease timing: Finnhub: after close.\nStart time approximate: the sour
+ ce gives only "after close"\, with no clock time\, so 4:30 PM EST is a def
+ ault.\nStatus: not reported (Finnhub does not say whether the date is conf
+ irmed or estimated).\nInvestor relations: https://ir.netflix.net
+URL:https://ir.netflix.net
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nflx-fy2026-q4-20270119@earnings-calendar
+DTSTAMP:20261205T000000Z
+SEQUENCE:0
+SUMMARY:DISPUTED: NFLX earnings\, Q4 FY26\, time not reported
+DTSTART:20270119T133000Z
+DTEND:20270119T143000Z
+DESCRIPTION:DISPUTED: the sources disagree on the date of this release.\nTh
+ is date (Tue Jan 19\, 2027) comes from Nasdaq and Alpha Vantage.\nFinnhub 
+ reports Mon Jan 18\, 2027 instead (listed as a separate DISPUTED event).\n
+ Earnings release. The conference call is normally the same day\, shortly a
+ fter the release\; the exact call time is in the company's own announcemen
+ t.\nRelease timing: Nasdaq: time not reported\; Alpha Vantage: time not re
+ ported.\nStart time approximate: no source says whether the release is bef
+ ore open or after close\, so 8:30 AM EST is a placeholder.\nStatus: estima
+ ted (Nasdaq). Alpha Vantage does not say whether the date is confirmed.\nI
+ nvestor relations: https://ir.netflix.net
+URL:https://ir.netflix.net
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:spcx-fy2026-q4@earnings-calendar
+DTSTAMP:20261205T000000Z
+SEQUENCE:0
+SUMMARY:SPCX earnings\, Q4 FY26\, time not reported
+DTSTART:20270119T133000Z
+DTEND:20270119T143000Z
 DESCRIPTION:Earnings release. The conference call is normally the same day\
  , shortly after the release\; the exact call time is in the company's own 
- announcement.\nRelease timing: Finnhub: after close.\nStart time approxima
- te: the source gives only "after close"\, with no clock time\, so 4:30 PM 
- EST is a default.\nDate source: Finnhub only (Nasdaq and Alpha Vantage hav
- e no date for this quarter).\nStatus: not reported (Finnhub does not say w
- hether the date is confirmed or estimated).\nInvestor relations: https://i
- r.netflix.net
-URL:https://ir.netflix.net
+ announcement.\nRelease timing: Nasdaq: time not reported\; Alpha Vantage: 
+ time not reported.\nStart time approximate: no source says whether the rel
+ ease is before open or after close\, so 8:30 AM EST is a placeholder.\nDat
+ e source: Nasdaq and Alpha Vantage only (Finnhub has no date for this quar
+ ter).\nStatus: estimated (Nasdaq). Alpha Vantage does not say whether the 
+ date is confirmed.
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
