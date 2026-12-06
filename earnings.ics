@@ -210,4 +210,58 @@ DESCRIPTION:Earnings release. The conference call is normally the same day\
  date is confirmed.
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:ge-fy2026-q4@earnings-calendar
+DTSTAMP:20261206T000000Z
+SEQUENCE:0
+SUMMARY:GE earnings\, Q4 FY26\, after close
+DTSTART:20270120T213000Z
+DTEND:20270120T223000Z
+DESCRIPTION:Earnings release. The conference call is normally the same day\
+ , shortly after the release\; the exact call time is in the company's own 
+ announcement.\nRelease timing: Finnhub: after close.\nStart time approxima
+ te: the source gives only "after close"\, with no clock time\, so 4:30 PM 
+ EST is a default.\nDate source: Finnhub only (Nasdaq and Alpha Vantage hav
+ e no date for this quarter).\nStatus: not reported (Finnhub does not say w
+ hether the date is confirmed or estimated).\nInvestor relations: https://w
+ ww.ge.com/investor-relations
+URL:https://www.ge.com/investor-relations
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:intc-fy2026-q4@earnings-calendar
+DTSTAMP:20261206T000000Z
+SEQUENCE:0
+SUMMARY:INTC earnings\, Q4 FY26\, after close
+DTSTART:20270120T213000Z
+DTEND:20270120T223000Z
+DESCRIPTION:Earnings release. The conference call is normally the same day\
+ , shortly after the release\; the exact call time is in the company's own 
+ announcement.\nRelease timing: Finnhub: after close.\nStart time approxima
+ te: the source gives only "after close"\, with no clock time\, so 4:30 PM 
+ EST is a default.\nDate source: Finnhub only (Nasdaq and Alpha Vantage hav
+ e no date for this quarter).\nStatus: not reported (Finnhub does not say w
+ hether the date is confirmed or estimated).\nInvestor relations: https://w
+ ww.intc.com
+URL:https://www.intc.com
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:isrg-fy2026-q4@earnings-calendar
+DTSTAMP:20261206T000000Z
+SEQUENCE:0
+SUMMARY:ISRG earnings\, Q4 FY26\, after close
+DTSTART:20270120T213000Z
+DTEND:20270120T223000Z
+DESCRIPTION:Earnings release. The conference call is normally the same day\
+ , shortly after the release\; the exact call time is in the company's own 
+ announcement.\nRelease timing: Finnhub: after close.\nStart time approxima
+ te: the source gives only "after close"\, with no clock time\, so 4:30 PM 
+ EST is a default.\nDate source: Finnhub only (Nasdaq and Alpha Vantage hav
+ e no date for this quarter).\nStatus: not reported (Finnhub does not say w
+ hether the date is confirmed or estimated).\nInvestor relations: https://i
+ nvestor.intuitive.com
+URL:https://investor.intuitive.com
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
