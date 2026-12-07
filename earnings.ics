@@ -264,4 +264,41 @@ DESCRIPTION:Earnings release. The conference call is normally the same day\
 URL:https://investor.intuitive.com
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:gs-fy2026-q4@earnings-calendar
+DTSTAMP:20261207T000000Z
+SEQUENCE:0
+SUMMARY:GS earnings\, Q4 FY26\, time not reported
+DTSTART:20270121T133000Z
+DTEND:20270121T143000Z
+DESCRIPTION:Earnings release. The conference call is normally the same day\
+ , shortly after the release\; the exact call time is in the company's own 
+ announcement.\nRelease timing: Nasdaq: time not reported\; Alpha Vantage: 
+ time not reported.\nStart time approximate: no source says whether the rel
+ ease is before open or after close\, so 8:30 AM EST is a placeholder.\nDat
+ e source: Nasdaq and Alpha Vantage only (Finnhub has no date for this quar
+ ter).\nStatus: estimated (Nasdaq). Alpha Vantage does not say whether the 
+ date is confirmed.\nInvestor relations: https://www.goldmansachs.com/inves
+ tor-relations/
+URL:https://www.goldmansachs.com/investor-relations/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tsm-fy2026-q4@earnings-calendar
+DTSTAMP:20261207T000000Z
+SEQUENCE:0
+SUMMARY:TSM earnings\, Q4 FY26\, time not reported
+DTSTART:20270121T133000Z
+DTEND:20270121T143000Z
+DESCRIPTION:Earnings release. The conference call is normally the same day\
+ , shortly after the release\; the exact call time is in the company's own 
+ announcement.\nRelease timing: Nasdaq: time not reported\; Alpha Vantage: 
+ time not reported.\nStart time approximate: no source says whether the rel
+ ease is before open or after close\, so 8:30 AM EST is a placeholder.\nDat
+ e source: Nasdaq and Alpha Vantage only (Finnhub has no date for this quar
+ ter).\nStatus: estimated (Nasdaq). Alpha Vantage does not say whether the 
+ date is confirmed.\nInvestor relations: https://investor.tsmc.com
+URL:https://investor.tsmc.com
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
