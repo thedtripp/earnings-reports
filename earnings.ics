@@ -9,19 +9,19 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:avgo-fy2026-q4@earnings-calendar
-DTSTAMP:20261112T000000Z
-SEQUENCE:1
+DTSTAMP:20261209T000000Z
+SEQUENCE:2
 SUMMARY:AVGO earnings\, Q4 FY26\, after close
 DTSTART:20261209T213000Z
 DTEND:20261209T223000Z
 DESCRIPTION:Earnings release. The conference call is normally the same day\
  , shortly after the release\; the exact call time is in the company's own 
- announcement.\nRelease timing: Finnhub: after close\; Nasdaq: after close\
- ; Alpha Vantage: after close.\nStart time approximate: the sources give on
- ly "after close"\, with no clock time\, so 4:30 PM EST is a default.\nDate
-  source: Finnhub\, Nasdaq and Alpha Vantage agree.\nStatus: confirmed (Nas
- daq). Finnhub and Alpha Vantage do not say whether the date is confirmed.\
- nInvestor relations: https://investors.broadcom.com
+ announcement.\nRelease timing: Finnhub: after close\; Alpha Vantage: after
+  close.\nStart time approximate: the sources give only "after close"\, wit
+ h no clock time\, so 4:30 PM EST is a default.\nDate source: Finnhub and A
+ lpha Vantage only (Nasdaq has no date for this quarter).\nStatus: not repo
+ rted (Finnhub and Alpha Vantage do not say whether the date is confirmed o
+ r estimated).\nInvestor relations: https://investors.broadcom.com
 URL:https://investors.broadcom.com
 TRANSP:TRANSPARENT
 END:VEVENT
