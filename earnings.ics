@@ -840,6 +840,25 @@ URL:https://ir.amd.com
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:lly-fy2026-q4-20270202@earnings-calendar
+DTSTAMP:20261220T000000Z
+SEQUENCE:0
+SUMMARY:DISPUTED: LLY earnings\, Q4 FY26\, before open
+DTSTART:20270202T133000Z
+DTEND:20270202T143000Z
+DESCRIPTION:DISPUTED: the sources disagree on the date of this release.\nTh
+ is date (Tue Feb 2\, 2027) comes from Finnhub.\nAlpha Vantage reports Wed 
+ Feb 3\, 2027 instead (listed as a separate DISPUTED event).\nEarnings rele
+ ase. The conference call is normally the same day\, shortly after the rele
+ ase\; the exact call time is in the company's own announcement.\nRelease t
+ iming: Finnhub: before open.\nStart time approximate: the source gives onl
+ y "before open"\, with no clock time\, so 8:30 AM EST is a default.\nStatu
+ s: not reported (Finnhub does not say whether the date is confirmed or est
+ imated).\nInvestor relations: https://investor.lilly.com
+URL:https://investor.lilly.com
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:lly-fy2026-q4@earnings-calendar
 DTSTAMP:20261219T000000Z
 SEQUENCE:0
@@ -878,6 +897,25 @@ URL:https://ir.take2games.com
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:googl-fy2026-q4-20270202@earnings-calendar
+DTSTAMP:20261220T000000Z
+SEQUENCE:0
+SUMMARY:DISPUTED: GOOGL earnings\, Q4 FY26\, after close
+DTSTART:20270202T213000Z
+DTEND:20270202T223000Z
+DESCRIPTION:DISPUTED: the sources disagree on the date of this release.\nTh
+ is date (Tue Feb 2\, 2027) comes from Finnhub.\nAlpha Vantage reports Wed 
+ Feb 3\, 2027 instead (listed as a separate DISPUTED event).\nEarnings rele
+ ase. The conference call is normally the same day\, shortly after the rele
+ ase\; the exact call time is in the company's own announcement.\nRelease t
+ iming: Finnhub: after close.\nStart time approximate: the source gives onl
+ y "after close"\, with no clock time\, so 4:30 PM EST is a default.\nStatu
+ s: not reported (Finnhub does not say whether the date is confirmed or est
+ imated).\nInvestor relations: https://abc.xyz/investor/
+URL:https://abc.xyz/investor/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:googl-fy2026-q4@earnings-calendar
 DTSTAMP:20261219T000000Z
 SEQUENCE:0
@@ -893,6 +931,99 @@ DESCRIPTION:Earnings release. The conference call is normally the same day\
  ate is confirmed or estimated).\nInvestor relations: https://abc.xyz/inves
  tor/
 URL:https://abc.xyz/investor/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:googl-fy2026-q4-20270203@earnings-calendar
+DTSTAMP:20261220T000000Z
+SEQUENCE:0
+SUMMARY:DISPUTED: GOOGL earnings\, Q4 FY26\, time not reported
+DTSTART:20270203T133000Z
+DTEND:20270203T143000Z
+DESCRIPTION:DISPUTED: the sources disagree on the date of this release.\nTh
+ is date (Wed Feb 3\, 2027) comes from Alpha Vantage.\nFinnhub reports Tue 
+ Feb 2\, 2027 instead (listed as a separate DISPUTED event).\nEarnings rele
+ ase. The conference call is normally the same day\, shortly after the rele
+ ase\; the exact call time is in the company's own announcement.\nRelease t
+ iming: Alpha Vantage: time not reported.\nStart time approximate: no sourc
+ e says whether the release is before open or after close\, so 8:30 AM EST 
+ is a placeholder.\nStatus: not reported (Alpha Vantage does not say whethe
+ r the date is confirmed or estimated).\nInvestor relations: https://abc.xy
+ z/investor/
+URL:https://abc.xyz/investor/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lly-fy2026-q4-20270203@earnings-calendar
+DTSTAMP:20261220T000000Z
+SEQUENCE:0
+SUMMARY:DISPUTED: LLY earnings\, Q4 FY26\, time not reported
+DTSTART:20270203T133000Z
+DTEND:20270203T143000Z
+DESCRIPTION:DISPUTED: the sources disagree on the date of this release.\nTh
+ is date (Wed Feb 3\, 2027) comes from Alpha Vantage.\nFinnhub reports Tue 
+ Feb 2\, 2027 instead (listed as a separate DISPUTED event).\nEarnings rele
+ ase. The conference call is normally the same day\, shortly after the rele
+ ase\; the exact call time is in the company's own announcement.\nRelease t
+ iming: Alpha Vantage: time not reported.\nStart time approximate: no sourc
+ e says whether the release is before open or after close\, so 8:30 AM EST 
+ is a placeholder.\nStatus: not reported (Alpha Vantage does not say whethe
+ r the date is confirmed or estimated).\nInvestor relations: https://invest
+ or.lilly.com
+URL:https://investor.lilly.com
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:amzn-fy2026-q4@earnings-calendar
+DTSTAMP:20261220T000000Z
+SEQUENCE:0
+SUMMARY:AMZN earnings\, Q4 FY26\, after close
+DTSTART:20270203T213000Z
+DTEND:20270203T223000Z
+DESCRIPTION:Earnings release. The conference call is normally the same day\
+ , shortly after the release\; the exact call time is in the company's own 
+ announcement.\nRelease timing: Finnhub: after close.\nStart time approxima
+ te: the source gives only "after close"\, with no clock time\, so 4:30 PM 
+ EST is a default.\nDate source: Finnhub only (Alpha Vantage has no date fo
+ r this quarter).\nStatus: not reported (Finnhub does not say whether the d
+ ate is confirmed or estimated).\nInvestor relations: https://ir.aboutamazo
+ n.com
+URL:https://ir.aboutamazon.com
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rblx-fy2026-q4@earnings-calendar
+DTSTAMP:20261220T000000Z
+SEQUENCE:0
+SUMMARY:RBLX earnings\, Q4 FY26\, after close
+DTSTART:20270203T213000Z
+DTEND:20270203T223000Z
+DESCRIPTION:Earnings release. The conference call is normally the same day\
+ , shortly after the release\; the exact call time is in the company's own 
+ announcement.\nRelease timing: Finnhub: after close.\nStart time approxima
+ te: the source gives only "after close"\, with no clock time\, so 4:30 PM 
+ EST is a default.\nDate source: Finnhub only (Alpha Vantage has no date fo
+ r this quarter).\nStatus: not reported (Finnhub does not say whether the d
+ ate is confirmed or estimated).\nInvestor relations: https://ir.roblox.com
+URL:https://ir.roblox.com
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rddt-fy2026-q4@earnings-calendar
+DTSTAMP:20261220T000000Z
+SEQUENCE:0
+SUMMARY:RDDT earnings\, Q4 FY26\, after close
+DTSTART:20270203T213000Z
+DTEND:20270203T223000Z
+DESCRIPTION:Earnings release. The conference call is normally the same day\
+ , shortly after the release\; the exact call time is in the company's own 
+ announcement.\nRelease timing: Finnhub: after close.\nStart time approxima
+ te: the source gives only "after close"\, with no clock time\, so 4:30 PM 
+ EST is a default.\nDate source: Finnhub only (Alpha Vantage has no date fo
+ r this quarter).\nStatus: not reported (Finnhub does not say whether the d
+ ate is confirmed or estimated).\nInvestor relations: https://investor.redd
+ itinc.com
+URL:https://investor.redditinc.com
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
