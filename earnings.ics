@@ -443,6 +443,26 @@ URL:https://ir.tesla.com
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:aapl-fy2027-q1-20270127@earnings-calendar
+DTSTAMP:20261221T000000Z
+SEQUENCE:0
+SUMMARY:DISPUTED: AAPL earnings\, Q1 FY27\, time not reported
+DTSTART:20270127T133000Z
+DTEND:20270127T143000Z
+DESCRIPTION:DISPUTED: the sources disagree on the date of this release.\nTh
+ is date (Wed Jan 27\, 2027) comes from Finnhub.\nAlpha Vantage reports Thu
+  Feb 4\, 2027 instead (listed as a separate DISPUTED event).\nEarnings rel
+ ease. The conference call is normally the same day\, shortly after the rel
+ ease\; the exact call time is in the company's own announcement.\nRelease 
+ timing: Finnhub: time not reported.\nStart time approximate: no source say
+ s whether the release is before open or after close\, so 8:30 AM EST is a 
+ placeholder.\nStatus: not reported (Finnhub does not say whether the date 
+ is confirmed or estimated).\nInvestor relations: https://investor.apple.co
+ m
+URL:https://investor.apple.com
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:aapl-fy2027-q1@earnings-calendar
 DTSTAMP:20261218T000000Z
 SEQUENCE:0
@@ -514,6 +534,25 @@ DESCRIPTION:DISPUTED: the sources disagree on the date of this release.\nTh
  her the date is confirmed or estimated).\nInvestor relations: https://www.
  ibm.com/investor
 URL:https://www.ibm.com/investor
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:klac-fy2027-q2-20270127@earnings-calendar
+DTSTAMP:20261221T000000Z
+SEQUENCE:0
+SUMMARY:DISPUTED: KLAC earnings\, Q2 FY27\, time not reported
+DTSTART:20270127T133000Z
+DTEND:20270127T143000Z
+DESCRIPTION:DISPUTED: the sources disagree on the date of this release.\nTh
+ is date (Wed Jan 27\, 2027) comes from Finnhub.\nAlpha Vantage reports Thu
+  Feb 4\, 2027 instead (listed as a separate DISPUTED event).\nEarnings rel
+ ease. The conference call is normally the same day\, shortly after the rel
+ ease\; the exact call time is in the company's own announcement.\nRelease 
+ timing: Finnhub: time not reported.\nStart time approximate: no source say
+ s whether the release is before open or after close\, so 8:30 AM EST is a 
+ placeholder.\nStatus: not reported (Finnhub does not say whether the date 
+ is confirmed or estimated).\nInvestor relations: https://ir.kla.com
+URL:https://ir.kla.com
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -612,6 +651,25 @@ DESCRIPTION:DISPUTED: the sources disagree on the date of this release.\nTh
  her the date is confirmed or estimated).\nInvestor relations: https://ir.t
  esla.com
 URL:https://ir.tesla.com
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:v-fy2027-q1-20270127@earnings-calendar
+DTSTAMP:20261221T000000Z
+SEQUENCE:0
+SUMMARY:DISPUTED: V earnings\, Q1 FY27\, time not reported
+DTSTART:20270127T133000Z
+DTEND:20270127T143000Z
+DESCRIPTION:DISPUTED: the sources disagree on the date of this release.\nTh
+ is date (Wed Jan 27\, 2027) comes from Finnhub.\nAlpha Vantage reports Thu
+  Feb 4\, 2027 instead (listed as a separate DISPUTED event).\nEarnings rel
+ ease. The conference call is normally the same day\, shortly after the rel
+ ease\; the exact call time is in the company's own announcement.\nRelease 
+ timing: Finnhub: time not reported.\nStart time approximate: no source say
+ s whether the release is before open or after close\, so 8:30 AM EST is a 
+ placeholder.\nStatus: not reported (Finnhub does not say whether the date 
+ is confirmed or estimated).\nInvestor relations: https://investor.visa.com
+URL:https://investor.visa.com
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -974,6 +1032,25 @@ URL:https://investor.lilly.com
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:amzn-fy2026-q4-20270203@earnings-calendar
+DTSTAMP:20261221T000000Z
+SEQUENCE:0
+SUMMARY:DISPUTED: AMZN earnings\, Q4 FY26\, after close
+DTSTART:20270203T213000Z
+DTEND:20270203T223000Z
+DESCRIPTION:DISPUTED: the sources disagree on the date of this release.\nTh
+ is date (Wed Feb 3\, 2027) comes from Finnhub.\nAlpha Vantage reports Thu 
+ Feb 4\, 2027 instead (listed as a separate DISPUTED event).\nEarnings rele
+ ase. The conference call is normally the same day\, shortly after the rele
+ ase\; the exact call time is in the company's own announcement.\nRelease t
+ iming: Finnhub: after close.\nStart time approximate: the source gives onl
+ y "after close"\, with no clock time\, so 4:30 PM EST is a default.\nStatu
+ s: not reported (Finnhub does not say whether the date is confirmed or est
+ imated).\nInvestor relations: https://ir.aboutamazon.com
+URL:https://ir.aboutamazon.com
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:amzn-fy2026-q4@earnings-calendar
 DTSTAMP:20261220T000000Z
 SEQUENCE:0
@@ -989,6 +1066,25 @@ DESCRIPTION:Earnings release. The conference call is normally the same day\
  ate is confirmed or estimated).\nInvestor relations: https://ir.aboutamazo
  n.com
 URL:https://ir.aboutamazon.com
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rblx-fy2026-q4-20270203@earnings-calendar
+DTSTAMP:20261221T000000Z
+SEQUENCE:0
+SUMMARY:DISPUTED: RBLX earnings\, Q4 FY26\, after close
+DTSTART:20270203T213000Z
+DTEND:20270203T223000Z
+DESCRIPTION:DISPUTED: the sources disagree on the date of this release.\nTh
+ is date (Wed Feb 3\, 2027) comes from Finnhub.\nAlpha Vantage reports Thu 
+ Feb 4\, 2027 instead (listed as a separate DISPUTED event).\nEarnings rele
+ ase. The conference call is normally the same day\, shortly after the rele
+ ase\; the exact call time is in the company's own announcement.\nRelease t
+ iming: Finnhub: after close.\nStart time approximate: the source gives onl
+ y "after close"\, with no clock time\, so 4:30 PM EST is a default.\nStatu
+ s: not reported (Finnhub does not say whether the date is confirmed or est
+ imated).\nInvestor relations: https://ir.roblox.com
+URL:https://ir.roblox.com
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1009,6 +1105,25 @@ URL:https://ir.roblox.com
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:rddt-fy2026-q4-20270203@earnings-calendar
+DTSTAMP:20261221T000000Z
+SEQUENCE:0
+SUMMARY:DISPUTED: RDDT earnings\, Q4 FY26\, after close
+DTSTART:20270203T213000Z
+DTEND:20270203T223000Z
+DESCRIPTION:DISPUTED: the sources disagree on the date of this release.\nTh
+ is date (Wed Feb 3\, 2027) comes from Finnhub.\nAlpha Vantage reports Thu 
+ Feb 4\, 2027 instead (listed as a separate DISPUTED event).\nEarnings rele
+ ase. The conference call is normally the same day\, shortly after the rele
+ ase\; the exact call time is in the company's own announcement.\nRelease t
+ iming: Finnhub: after close.\nStart time approximate: the source gives onl
+ y "after close"\, with no clock time\, so 4:30 PM EST is a default.\nStatu
+ s: not reported (Finnhub does not say whether the date is confirmed or est
+ imated).\nInvestor relations: https://investor.redditinc.com
+URL:https://investor.redditinc.com
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:rddt-fy2026-q4@earnings-calendar
 DTSTAMP:20261220T000000Z
 SEQUENCE:0
@@ -1024,6 +1139,126 @@ DESCRIPTION:Earnings release. The conference call is normally the same day\
  ate is confirmed or estimated).\nInvestor relations: https://investor.redd
  itinc.com
 URL:https://investor.redditinc.com
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aapl-fy2027-q1-20270204@earnings-calendar
+DTSTAMP:20261221T000000Z
+SEQUENCE:0
+SUMMARY:DISPUTED: AAPL earnings\, Q1 FY27\, time not reported
+DTSTART:20270204T133000Z
+DTEND:20270204T143000Z
+DESCRIPTION:DISPUTED: the sources disagree on the date of this release.\nTh
+ is date (Thu Feb 4\, 2027) comes from Alpha Vantage.\nFinnhub reports Wed 
+ Jan 27\, 2027 instead (listed as a separate DISPUTED event).\nEarnings rel
+ ease. The conference call is normally the same day\, shortly after the rel
+ ease\; the exact call time is in the company's own announcement.\nRelease 
+ timing: Alpha Vantage: time not reported.\nStart time approximate: no sour
+ ce says whether the release is before open or after close\, so 8:30 AM EST
+  is a placeholder.\nStatus: not reported (Alpha Vantage does not say wheth
+ er the date is confirmed or estimated).\nInvestor relations: https://inves
+ tor.apple.com
+URL:https://investor.apple.com
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:amzn-fy2026-q4-20270204@earnings-calendar
+DTSTAMP:20261221T000000Z
+SEQUENCE:0
+SUMMARY:DISPUTED: AMZN earnings\, Q4 FY26\, time not reported
+DTSTART:20270204T133000Z
+DTEND:20270204T143000Z
+DESCRIPTION:DISPUTED: the sources disagree on the date of this release.\nTh
+ is date (Thu Feb 4\, 2027) comes from Alpha Vantage.\nFinnhub reports Wed 
+ Feb 3\, 2027 instead (listed as a separate DISPUTED event).\nEarnings rele
+ ase. The conference call is normally the same day\, shortly after the rele
+ ase\; the exact call time is in the company's own announcement.\nRelease t
+ iming: Alpha Vantage: time not reported.\nStart time approximate: no sourc
+ e says whether the release is before open or after close\, so 8:30 AM EST 
+ is a placeholder.\nStatus: not reported (Alpha Vantage does not say whethe
+ r the date is confirmed or estimated).\nInvestor relations: https://ir.abo
+ utamazon.com
+URL:https://ir.aboutamazon.com
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:klac-fy2027-q2-20270204@earnings-calendar
+DTSTAMP:20261221T000000Z
+SEQUENCE:0
+SUMMARY:DISPUTED: KLAC earnings\, Q2 FY27\, time not reported
+DTSTART:20270204T133000Z
+DTEND:20270204T143000Z
+DESCRIPTION:DISPUTED: the sources disagree on the date of this release.\nTh
+ is date (Thu Feb 4\, 2027) comes from Alpha Vantage.\nFinnhub reports Wed 
+ Jan 27\, 2027 instead (listed as a separate DISPUTED event).\nEarnings rel
+ ease. The conference call is normally the same day\, shortly after the rel
+ ease\; the exact call time is in the company's own announcement.\nRelease 
+ timing: Alpha Vantage: time not reported.\nStart time approximate: no sour
+ ce says whether the release is before open or after close\, so 8:30 AM EST
+  is a placeholder.\nStatus: not reported (Alpha Vantage does not say wheth
+ er the date is confirmed or estimated).\nInvestor relations: https://ir.kl
+ a.com
+URL:https://ir.kla.com
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rblx-fy2026-q4-20270204@earnings-calendar
+DTSTAMP:20261221T000000Z
+SEQUENCE:0
+SUMMARY:DISPUTED: RBLX earnings\, Q4 FY26\, time not reported
+DTSTART:20270204T133000Z
+DTEND:20270204T143000Z
+DESCRIPTION:DISPUTED: the sources disagree on the date of this release.\nTh
+ is date (Thu Feb 4\, 2027) comes from Alpha Vantage.\nFinnhub reports Wed 
+ Feb 3\, 2027 instead (listed as a separate DISPUTED event).\nEarnings rele
+ ase. The conference call is normally the same day\, shortly after the rele
+ ase\; the exact call time is in the company's own announcement.\nRelease t
+ iming: Alpha Vantage: time not reported.\nStart time approximate: no sourc
+ e says whether the release is before open or after close\, so 8:30 AM EST 
+ is a placeholder.\nStatus: not reported (Alpha Vantage does not say whethe
+ r the date is confirmed or estimated).\nInvestor relations: https://ir.rob
+ lox.com
+URL:https://ir.roblox.com
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rddt-fy2026-q4-20270204@earnings-calendar
+DTSTAMP:20261221T000000Z
+SEQUENCE:0
+SUMMARY:DISPUTED: RDDT earnings\, Q4 FY26\, time not reported
+DTSTART:20270204T133000Z
+DTEND:20270204T143000Z
+DESCRIPTION:DISPUTED: the sources disagree on the date of this release.\nTh
+ is date (Thu Feb 4\, 2027) comes from Alpha Vantage.\nFinnhub reports Wed 
+ Feb 3\, 2027 instead (listed as a separate DISPUTED event).\nEarnings rele
+ ase. The conference call is normally the same day\, shortly after the rele
+ ase\; the exact call time is in the company's own announcement.\nRelease t
+ iming: Alpha Vantage: time not reported.\nStart time approximate: no sourc
+ e says whether the release is before open or after close\, so 8:30 AM EST 
+ is a placeholder.\nStatus: not reported (Alpha Vantage does not say whethe
+ r the date is confirmed or estimated).\nInvestor relations: https://invest
+ or.redditinc.com
+URL:https://investor.redditinc.com
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:v-fy2027-q1-20270204@earnings-calendar
+DTSTAMP:20261221T000000Z
+SEQUENCE:0
+SUMMARY:DISPUTED: V earnings\, Q1 FY27\, time not reported
+DTSTART:20270204T133000Z
+DTEND:20270204T143000Z
+DESCRIPTION:DISPUTED: the sources disagree on the date of this release.\nTh
+ is date (Thu Feb 4\, 2027) comes from Alpha Vantage.\nFinnhub reports Wed 
+ Jan 27\, 2027 instead (listed as a separate DISPUTED event).\nEarnings rel
+ ease. The conference call is normally the same day\, shortly after the rel
+ ease\; the exact call time is in the company's own announcement.\nRelease 
+ timing: Alpha Vantage: time not reported.\nStart time approximate: no sour
+ ce says whether the release is before open or after close\, so 8:30 AM EST
+  is a placeholder.\nStatus: not reported (Alpha Vantage does not say wheth
+ er the date is confirmed or estimated).\nInvestor relations: https://inves
+ tor.visa.com
+URL:https://investor.visa.com
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
