@@ -267,6 +267,24 @@ URL:https://ir.netflix.net
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:nflx-fy2026-q4@earnings-calendar
+DTSTAMP:20261222T000000Z
+SEQUENCE:0
+SUMMARY:NFLX earnings\, Q4 FY26\, after close
+DTSTART:20270121T213000Z
+DTEND:20270121T223000Z
+DESCRIPTION:Earnings release. The conference call is normally the same day\
+ , shortly after the release\; the exact call time is in the company's own 
+ announcement.\nRelease timing: Finnhub: after close\; Alpha Vantage: after
+  close.\nStart time approximate: the sources give only "after close"\, wit
+ h no clock time\, so 4:30 PM EST is a default.\nDate source: Finnhub and A
+ lpha Vantage agree.\nStatus: not reported (Finnhub and Alpha Vantage do no
+ t say whether the date is confirmed or estimated).\nInvestor relations: ht
+ tps://ir.netflix.net
+URL:https://ir.netflix.net
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:txn-fy2026-q4-20270125@earnings-calendar
 DTSTAMP:20261218T000000Z
 SEQUENCE:0
