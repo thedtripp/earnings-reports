@@ -1279,4 +1279,40 @@ DESCRIPTION:DISPUTED: the sources disagree on the date of this release.\nTh
 URL:https://investor.visa.com
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:csco-fy2027-q2@earnings-calendar
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+SUMMARY:CSCO earnings\, Q2 FY27\, time not reported
+DTSTART:20270209T133000Z
+DTEND:20270209T143000Z
+DESCRIPTION:Earnings release. The conference call is normally the same day\
+ , shortly after the release\; the exact call time is in the company's own 
+ announcement.\nRelease timing: Finnhub: time not reported.\nStart time app
+ roximate: no source says whether the release is before open or after close
+ \, so 8:30 AM EST is a placeholder.\nDate source: Finnhub only (Alpha Vant
+ age has no date for this quarter).\nStatus: not reported (Finnhub does not
+  say whether the date is confirmed or estimated).\nInvestor relations: htt
+ ps://investor.cisco.com
+URL:https://investor.cisco.com
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:app-fy2026-q4@earnings-calendar
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+SUMMARY:APP earnings\, Q4 FY26\, after close
+DTSTART:20270209T213000Z
+DTEND:20270209T223000Z
+DESCRIPTION:Earnings release. The conference call is normally the same day\
+ , shortly after the release\; the exact call time is in the company's own 
+ announcement.\nRelease timing: Finnhub: after close.\nStart time approxima
+ te: the source gives only "after close"\, with no clock time\, so 4:30 PM 
+ EST is a default.\nDate source: Finnhub only (Alpha Vantage has no date fo
+ r this quarter).\nStatus: not reported (Finnhub does not say whether the d
+ ate is confirmed or estimated).\nInvestor relations: https://investors.app
+ lovin.com
+URL:https://investors.applovin.com
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
