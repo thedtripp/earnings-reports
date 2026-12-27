@@ -1280,6 +1280,26 @@ URL:https://investor.visa.com
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:csco-fy2027-q2-20270209@earnings-calendar
+DTSTAMP:20261227T000000Z
+SEQUENCE:0
+SUMMARY:DISPUTED: CSCO earnings\, Q2 FY27\, time not reported
+DTSTART:20270209T133000Z
+DTEND:20270209T143000Z
+DESCRIPTION:DISPUTED: the sources disagree on the date of this release.\nTh
+ is date (Tue Feb 9\, 2027) comes from Finnhub.\nAlpha Vantage reports Wed 
+ Feb 10\, 2027 instead (listed as a separate DISPUTED event).\nEarnings rel
+ ease. The conference call is normally the same day\, shortly after the rel
+ ease\; the exact call time is in the company's own announcement.\nRelease 
+ timing: Finnhub: time not reported.\nStart time approximate: no source say
+ s whether the release is before open or after close\, so 8:30 AM EST is a 
+ placeholder.\nStatus: not reported (Finnhub does not say whether the date 
+ is confirmed or estimated).\nInvestor relations: https://investor.cisco.co
+ m
+URL:https://investor.cisco.com
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:csco-fy2027-q2@earnings-calendar
 DTSTAMP:20261226T000000Z
 SEQUENCE:0
@@ -1298,6 +1318,25 @@ URL:https://investor.cisco.com
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:app-fy2026-q4-20270209@earnings-calendar
+DTSTAMP:20261227T000000Z
+SEQUENCE:0
+SUMMARY:DISPUTED: APP earnings\, Q4 FY26\, after close
+DTSTART:20270209T213000Z
+DTEND:20270209T223000Z
+DESCRIPTION:DISPUTED: the sources disagree on the date of this release.\nTh
+ is date (Tue Feb 9\, 2027) comes from Finnhub.\nAlpha Vantage reports Wed 
+ Feb 10\, 2027 instead (listed as a separate DISPUTED event).\nEarnings rel
+ ease. The conference call is normally the same day\, shortly after the rel
+ ease\; the exact call time is in the company's own announcement.\nRelease 
+ timing: Finnhub: after close.\nStart time approximate: the source gives on
+ ly "after close"\, with no clock time\, so 4:30 PM EST is a default.\nStat
+ us: not reported (Finnhub does not say whether the date is confirmed or es
+ timated).\nInvestor relations: https://investors.applovin.com
+URL:https://investors.applovin.com
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:app-fy2026-q4@earnings-calendar
 DTSTAMP:20261226T000000Z
 SEQUENCE:0
@@ -1313,6 +1352,100 @@ DESCRIPTION:Earnings release. The conference call is normally the same day\
  ate is confirmed or estimated).\nInvestor relations: https://investors.app
  lovin.com
 URL:https://investors.applovin.com
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:amat-fy2027-q1@earnings-calendar
+DTSTAMP:20261227T000000Z
+SEQUENCE:0
+SUMMARY:AMAT earnings\, Q1 FY27\, time not reported
+DTSTART:20270210T133000Z
+DTEND:20270210T143000Z
+DESCRIPTION:Earnings release. The conference call is normally the same day\
+ , shortly after the release\; the exact call time is in the company's own 
+ announcement.\nRelease timing: Finnhub: time not reported.\nStart time app
+ roximate: no source says whether the release is before open or after close
+ \, so 8:30 AM EST is a placeholder.\nDate source: Finnhub only (Alpha Vant
+ age has no date for this quarter).\nStatus: not reported (Finnhub does not
+  say whether the date is confirmed or estimated).\nInvestor relations: htt
+ ps://ir.appliedmaterials.com
+URL:https://ir.appliedmaterials.com
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:app-fy2026-q4-20270210@earnings-calendar
+DTSTAMP:20261227T000000Z
+SEQUENCE:0
+SUMMARY:DISPUTED: APP earnings\, Q4 FY26\, time not reported
+DTSTART:20270210T133000Z
+DTEND:20270210T143000Z
+DESCRIPTION:DISPUTED: the sources disagree on the date of this release.\nTh
+ is date (Wed Feb 10\, 2027) comes from Alpha Vantage.\nFinnhub reports Tue
+  Feb 9\, 2027 instead (listed as a separate DISPUTED event).\nEarnings rel
+ ease. The conference call is normally the same day\, shortly after the rel
+ ease\; the exact call time is in the company's own announcement.\nRelease 
+ timing: Alpha Vantage: time not reported.\nStart time approximate: no sour
+ ce says whether the release is before open or after close\, so 8:30 AM EST
+  is a placeholder.\nStatus: not reported (Alpha Vantage does not say wheth
+ er the date is confirmed or estimated).\nInvestor relations: https://inves
+ tors.applovin.com
+URL:https://investors.applovin.com
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:csco-fy2027-q2-20270210@earnings-calendar
+DTSTAMP:20261227T000000Z
+SEQUENCE:0
+SUMMARY:DISPUTED: CSCO earnings\, Q2 FY27\, time not reported
+DTSTART:20270210T133000Z
+DTEND:20270210T143000Z
+DESCRIPTION:DISPUTED: the sources disagree on the date of this release.\nTh
+ is date (Wed Feb 10\, 2027) comes from Alpha Vantage.\nFinnhub reports Tue
+  Feb 9\, 2027 instead (listed as a separate DISPUTED event).\nEarnings rel
+ ease. The conference call is normally the same day\, shortly after the rel
+ ease\; the exact call time is in the company's own announcement.\nRelease 
+ timing: Alpha Vantage: time not reported.\nStart time approximate: no sour
+ ce says whether the release is before open or after close\, so 8:30 AM EST
+  is a placeholder.\nStatus: not reported (Alpha Vantage does not say wheth
+ er the date is confirmed or estimated).\nInvestor relations: https://inves
+ tor.cisco.com
+URL:https://investor.cisco.com
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:abnb-fy2026-q4@earnings-calendar
+DTSTAMP:20261227T000000Z
+SEQUENCE:0
+SUMMARY:ABNB earnings\, Q4 FY26\, after close
+DTSTART:20270210T213000Z
+DTEND:20270210T223000Z
+DESCRIPTION:Earnings release. The conference call is normally the same day\
+ , shortly after the release\; the exact call time is in the company's own 
+ announcement.\nRelease timing: Finnhub: after close.\nStart time approxima
+ te: the source gives only "after close"\, with no clock time\, so 4:30 PM 
+ EST is a default.\nDate source: Finnhub only (Alpha Vantage has no date fo
+ r this quarter).\nStatus: not reported (Finnhub does not say whether the d
+ ate is confirmed or estimated).\nInvestor relations: https://investors.air
+ bnb.com
+URL:https://investors.airbnb.com
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:anet-fy2026-q4@earnings-calendar
+DTSTAMP:20261227T000000Z
+SEQUENCE:0
+SUMMARY:ANET earnings\, Q4 FY26\, after close
+DTSTART:20270210T213000Z
+DTEND:20270210T223000Z
+DESCRIPTION:Earnings release. The conference call is normally the same day\
+ , shortly after the release\; the exact call time is in the company's own 
+ announcement.\nRelease timing: Finnhub: after close.\nStart time approxima
+ te: the source gives only "after close"\, with no clock time\, so 4:30 PM 
+ EST is a default.\nDate source: Finnhub only (Alpha Vantage has no date fo
+ r this quarter).\nStatus: not reported (Finnhub does not say whether the d
+ ate is confirmed or estimated).\nInvestor relations: https://investors.ari
+ sta.com
+URL:https://investors.arista.com
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
