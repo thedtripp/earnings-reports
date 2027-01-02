@@ -1567,6 +1567,26 @@ URL:https://investors.arista.com
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:panw-fy2027-q2-20270215@earnings-calendar
+DTSTAMP:20270102T000000Z
+SEQUENCE:0
+SUMMARY:DISPUTED: PANW earnings\, Q2 FY27\, time not reported
+DTSTART:20270215T133000Z
+DTEND:20270215T143000Z
+DESCRIPTION:DISPUTED: the sources disagree on the date of this release.\nTh
+ is date (Mon Feb 15\, 2027) comes from Finnhub.\nAlpha Vantage reports Tue
+  Feb 16\, 2027 instead (listed as a separate DISPUTED event).\nEarnings re
+ lease. The conference call is normally the same day\, shortly after the re
+ lease\; the exact call time is in the company's own announcement.\nRelease
+  timing: Finnhub: time not reported.\nStart time approximate: no source sa
+ ys whether the release is before open or after close\, so 8:30 AM EST is a
+  placeholder.\nStatus: not reported (Finnhub does not say whether the date
+  is confirmed or estimated).\nInvestor relations: https://investors.paloal
+ tonetworks.com
+URL:https://investors.paloaltonetworks.com
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:panw-fy2027-q2@earnings-calendar
 DTSTAMP:20270101T000000Z
 SEQUENCE:0
@@ -1600,6 +1620,44 @@ DESCRIPTION:Earnings release. The conference call is normally the same day\
  ate is confirmed or estimated).\nInvestor relations: https://ir.doordash.c
  om
 URL:https://ir.doordash.com
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:panw-fy2027-q2-20270216@earnings-calendar
+DTSTAMP:20270102T000000Z
+SEQUENCE:0
+SUMMARY:DISPUTED: PANW earnings\, Q2 FY27\, time not reported
+DTSTART:20270216T133000Z
+DTEND:20270216T143000Z
+DESCRIPTION:DISPUTED: the sources disagree on the date of this release.\nTh
+ is date (Tue Feb 16\, 2027) comes from Alpha Vantage.\nFinnhub reports Mon
+  Feb 15\, 2027 instead (listed as a separate DISPUTED event).\nEarnings re
+ lease. The conference call is normally the same day\, shortly after the re
+ lease\; the exact call time is in the company's own announcement.\nRelease
+  timing: Alpha Vantage: time not reported.\nStart time approximate: no sou
+ rce says whether the release is before open or after close\, so 8:30 AM ES
+ T is a placeholder.\nStatus: not reported (Alpha Vantage does not say whet
+ her the date is confirmed or estimated).\nInvestor relations: https://inve
+ stors.paloaltonetworks.com
+URL:https://investors.paloaltonetworks.com
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cvna-fy2026-q4@earnings-calendar
+DTSTAMP:20270102T000000Z
+SEQUENCE:0
+SUMMARY:CVNA earnings\, Q4 FY26\, after close
+DTSTART:20270216T213000Z
+DTEND:20270216T223000Z
+DESCRIPTION:Earnings release. The conference call is normally the same day\
+ , shortly after the release\; the exact call time is in the company's own 
+ announcement.\nRelease timing: Finnhub: after close.\nStart time approxima
+ te: the source gives only "after close"\, with no clock time\, so 4:30 PM 
+ EST is a default.\nDate source: Finnhub only (Alpha Vantage has no date fo
+ r this quarter).\nStatus: not reported (Finnhub does not say whether the d
+ ate is confirmed or estimated).\nInvestor relations: https://investors.car
+ vana.com
+URL:https://investors.carvana.com
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
